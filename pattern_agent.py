@@ -1,0 +1,1 @@
+from input_agent import PatternAgent   # re-export
