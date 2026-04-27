@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WaterMood AI | Premium Wellness Analytics</title>
+    <meta name="description" content="AI-powered hydration and mood tracking system.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <div class="bg-elements">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <main class="container">
+        <header class="glass-panel header">
+            <div class="logo">
+                <i class="fa-solid fa-droplet text-gradient"></i>
+                <h1>WaterMood <span>AI</span></h1>
+            </div>
+            <p class="subtitle">Intelligent hydration and mood synthesis</p>
+        </header>
+
+        <div class="grid-layout">
+            <!-- Input Form -->
+            <section class="glass-panel form-section" id="input-section">
+                <div class="section-header">
+                    <h2><i class="fa-solid fa-chart-pie"></i> Daily Log</h2>
+                </div>
+                
+                <form id="mood-form">
+                    <div class="form-group">
+                        <label>Water Intake (Glasses)</label>
+                        <div class="slider-container">
+                            <input type="range" id="glasses" min="0" max="15" value="3" step="0.5">
+                            <span id="glasses-val" class="value-badge">3</span>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Sleep (Hours)</label>
+                        <div class="slider-container">
+                            <input type="range" id="sleep" min="0" max="16" value="7" step="0.5">
+                            <span id="sleep-val" class="value-badge">7</span>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Current Mood</label>
+                        <div class="chip-group" id="mood-group">
+                            <div class="chip" data-value="energized"><i class="fa-solid fa-bolt"></i> Energized</div>
+                            <div class="chip" data-value="calm"><i class="fa-solid fa-leaf"></i> Calm</div>
+                            <div class="chip active" data-value="neutral"><i class="fa-solid fa-face-meh"></i> Neutral</div>
+                            <div class="chip" data-value="tired"><i class="fa-solid fa-bed"></i> Tired</div>
+                            <div class="chip" data-value="irritated"><i class="fa-solid fa-fire"></i> Irritated</div>
+                            <div class="chip" data-value="anxious"><i class="fa-solid fa-wind"></i> Anxious</div>
+                        </div>
+                        <input type="hidden" id="mood" value="neutral">
+                    </div>
+
+                    <div class="row">
+                        <div class="form-group half">
+                            <label>Activity Level</label>
+                            <div class="select-wrapper">
+                                <select id="activity">
+                                    <option value="low">Low</option>
+                                    <option value="moderate">Moderate</option>
+                                    <option value="high">High</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group half">
+                            <label>Weather</label>
+                            <div class="select-wrapper">
+                                <select id="weather">
+                                    <option value="sunny">Sunny</option>
+                                    <option value="cloudy">Cloudy</option>
+                                    <option value="hot">Hot</option>
+                                    <option value="cold">Cold</option>
+                                    <option value="rainy">Rainy</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn-primary" id="analyze-btn">
+                        <span>Analyze Data</span>
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    </button>
+                </form>
+            </section>
+
+            <!-- Results Dashboard -->
+            <section class="results-section hidden" id="results-section">
+                
+                <!-- Main Scores -->
+                <div class="scores-grid">
+                    <div class="glass-panel score-card">
+                        <div class="score-circle hydration-circle" style="--percent: 0%;">
+                            <div class="score-inner">
+                                <span id="hydration-score">--</span>
+                            </div>
+                        </div>
+                        <h3>Hydration Score</h3>
+                    </div>
+                    <div class="glass-panel score-card">
+                        <div class="score-circle mood-circle" style="--percent: 0%;">
+                            <div class="score-inner">
+                                <span id="mood-score">--</span>
+                            </div>
+                        </div>
+                        <h3>Mood Score</h3>
+                    </div>
+                </div>
+
+                <!-- Analysis Summary -->
+                <div class="glass-panel analysis-card mt-4">
+                    <div class="status-badges">
+                        <span class="badge" id="stability-badge">Stability: --</span>
+                        <span class="badge" id="risk-badge">Risk: --</span>
+                    </div>
+                    <div id="ai-summary" class="summary-text">
+                        Awaiting data...
+                    </div>
+                </div>
+
+                <!-- Flags & Insights -->
+                <div class="glass-panel insights-card mt-4">
+                    <h3><i class="fa-solid fa-lightbulb"></i> Insights & Flags</h3>
+                    <div id="flags-container" class="flags-list">
+                        <p class="empty-text">Run analysis to see detected patterns.</p>
+                    </div>
+                </div>
+
+            </section>
+        </div>
+
+        <!-- History & Trends -->
+        <section class="glass-panel mt-6" id="history-section">
+            <div class="section-header">
+                <h2><i class="fa-solid fa-timeline"></i> Trend Analysis</h2>
+                <button class="btn-secondary" id="refresh-trends"><i class="fa-solid fa-rotate-right"></i> Refresh</button>
+            </div>
+            <div class="trends-content" id="trends-content">
+                <p class="empty-text">Loading historical trends...</p>
+            </div>
+        </section>
+
+    </main>
+
+    <div class="loader-overlay" id="loader">
+        <div class="spinner"></div>
+        <p>Synthesizing Data...</p>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>

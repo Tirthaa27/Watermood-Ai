@@ -1,0 +1,499 @@
+[
+  {
+    "id": 1,
+    "date": "2026-04-27T14:21:30.531430",
+    "input": {
+      "activity": "high",
+      "glasses": 8,
+      "mood": "energized",
+      "sleep": 8,
+      "weather": "sunny"
+    },
+    "analysis": {
+      "hydration_score": 90,
+      "mood_score": 88,
+      "mood_stability": "High",
+      "risk_level": "Low",
+      "stability_confidence": 99.6,
+      "summary": "",
+      "insights": [],
+      "recommendations": [],
+      "sustainability_tip": "",
+      "rag_sources": [],
+      "pattern_flags": [],
+      "feedback_adjustment": 0,
+      "learning_notes": "",
+      "agent_logs": [
+        {
+          "stage": "InputAgent",
+          "status": "success",
+          "elapsed_s": 0.001,
+          "output_keys": [
+            "glasses",
+            "sleep",
+            "mood",
+            "activity",
+            "weather",
+            "input_errors",
+            "input_valid",
+            "logged_at"
+          ]
+        },
+        {
+          "stage": "PreprocessAgent",
+          "status": "success",
+          "elapsed_s": 0.0,
+          "output_keys": [
+            "glasses_norm",
+            "sleep_norm",
+            "activity_score",
+            "weather_score",
+            "mood_baseline",
+            "sleep_debt",
+            "hydration_deficit",
+            "weather_stress",
+            "wellness_index",
+            "mood_text"
+          ]
+        },
+        {
+          "stage": "PatternAgent",
+          "status": "success",
+          "elapsed_s": 0.0,
+          "output_keys": [
+            "pattern_flags",
+            "flags_count"
+          ]
+        },
+        {
+          "stage": "PredictionAgent",
+          "status": "success",
+          "elapsed_s": 0.044,
+          "output_keys": [
+            "hydration_score",
+            "mood_score",
+            "mood_stability",
+            "stability_confidence",
+            "risk_level"
+          ]
+        },
+        {
+          "stage": "RAGAgent",
+          "status": "success",
+          "elapsed_s": 0.0,
+          "output_keys": []
+        },
+        {
+          "stage": "RecommendationAgent",
+          "status": "success",
+          "elapsed_s": 0.0,
+          "output_keys": []
+        },
+        {
+          "stage": "ExplanationAgent",
+          "status": "success",
+          "elapsed_s": 0.0,
+          "output_keys": []
+        },
+        {
+          "stage": "FeedbackAgent",
+          "status": "success",
+          "elapsed_s": 0.0,
+          "output_keys": []
+        },
+        {
+          "stage": "LearningAgent",
+          "status": "success",
+          "elapsed_s": 0.0,
+          "output_keys": []
+        }
+      ],
+      "pipeline_elapsed_s": 0.045
+    }
+  },
+  {
+    "id": 1,
+    "date": "2026-04-20T10:00:00",
+    "input": {
+      "glasses": 2
+    },
+    "analysis": {
+      "hydration_score": 30,
+      "mood_score": 40
+    }
+  },
+  {
+    "id": 2,
+    "date": "2026-04-21T10:00:00",
+    "input": {
+      "glasses": 3
+    },
+    "analysis": {
+      "hydration_score": 40,
+      "mood_score": 30
+    }
+  },
+  {
+    "id": 3,
+    "date": "2026-04-22T10:00:00",
+    "input": {
+      "glasses": 2
+    },
+    "analysis": {
+      "hydration_score": 35,
+      "mood_score": 35
+    }
+  },
+  {
+    "id": 5,
+    "date": "2026-04-27T14:33:58.471290",
+    "input": {
+      "glasses": 7,
+      "sleep": 9,
+      "mood": "tired",
+      "activity": "moderate",
+      "weather": "sunny"
+    },
+    "analysis": {
+      "hydration_score": 80,
+      "mood_score": 79,
+      "mood_stability": "High",
+      "risk_level": "Low",
+      "stability_confidence": 90.9,
+      "summary": "",
+      "insights": [],
+      "recommendations": [],
+      "sustainability_tip": "",
+      "rag_sources": [],
+      "pattern_flags": [],
+      "feedback_adjustment": 0,
+      "learning_notes": "",
+      "agent_logs": [
+        {
+          "stage": "InputAgent",
+          "status": "success",
+          "elapsed_s": 0.001,
+          "output_keys": [
+            "glasses",
+            "sleep",
+            "mood",
+            "activity",
+            "weather",
+            "input_errors",
+            "input_valid",
+            "logged_at"
+          ]
+        },
+        {
+          "stage": "PreprocessAgent",
+          "status": "success",
+          "elapsed_s": 0.0,
+          "output_keys": [
+            "glasses_norm",
+            "sleep_norm",
+            "activity_score",
+            "weather_score",
+            "mood_baseline",
+            "sleep_debt",
+            "hydration_deficit",
+            "weather_stress",
+            "wellness_index",
+            "mood_text"
+          ]
+        },
+        {
+          "stage": "PatternAgent",
+          "status": "success",
+          "elapsed_s": 0.0,
+          "output_keys": [
+            "pattern_flags",
+            "flags_count"
+          ]
+        },
+        {
+          "stage": "PredictionAgent",
+          "status": "success",
+          "elapsed_s": 2.487,
+          "output_keys": [
+            "hydration_score",
+            "mood_score",
+            "mood_stability",
+            "stability_confidence",
+            "risk_level"
+          ]
+        },
+        {
+          "stage": "RAGAgent",
+          "status": "success",
+          "elapsed_s": 0.0,
+          "output_keys": []
+        },
+        {
+          "stage": "RecommendationAgent",
+          "status": "success",
+          "elapsed_s": 0.0,
+          "output_keys": []
+        },
+        {
+          "stage": "ExplanationAgent",
+          "status": "success",
+          "elapsed_s": 0.0,
+          "output_keys": []
+        },
+        {
+          "stage": "FeedbackAgent",
+          "status": "success",
+          "elapsed_s": 0.0,
+          "output_keys": []
+        },
+        {
+          "stage": "LearningAgent",
+          "status": "success",
+          "elapsed_s": 0.0,
+          "output_keys": []
+        }
+      ],
+      "pipeline_elapsed_s": 2.495
+    }
+  },
+  {
+    "id": 6,
+    "date": "2026-04-27T14:36:46.720849",
+    "input": {
+      "glasses": 10.5,
+      "sleep": 9,
+      "mood": "irritated",
+      "activity": "low",
+      "weather": "hot"
+    },
+    "analysis": {
+      "hydration_score": 96,
+      "mood_score": 86,
+      "mood_stability": "High",
+      "risk_level": "Low",
+      "stability_confidence": 96.1,
+      "summary": "",
+      "insights": [],
+      "recommendations": [],
+      "sustainability_tip": "",
+      "rag_sources": [],
+      "pattern_flags": [],
+      "feedback_adjustment": 0,
+      "learning_notes": "",
+      "agent_logs": [
+        {
+          "stage": "InputAgent",
+          "status": "success",
+          "elapsed_s": 0.001,
+          "output_keys": [
+            "glasses",
+            "sleep",
+            "mood",
+            "activity",
+            "weather",
+            "input_errors",
+            "input_valid",
+            "logged_at"
+          ]
+        },
+        {
+          "stage": "PreprocessAgent",
+          "status": "success",
+          "elapsed_s": 0.0,
+          "output_keys": [
+            "glasses_norm",
+            "sleep_norm",
+            "activity_score",
+            "weather_score",
+            "mood_baseline",
+            "sleep_debt",
+            "hydration_deficit",
+            "weather_stress",
+            "wellness_index",
+            "mood_text"
+          ]
+        },
+        {
+          "stage": "PatternAgent",
+          "status": "success",
+          "elapsed_s": 0.0,
+          "output_keys": [
+            "pattern_flags",
+            "flags_count"
+          ]
+        },
+        {
+          "stage": "PredictionAgent",
+          "status": "success",
+          "elapsed_s": 0.353,
+          "output_keys": [
+            "hydration_score",
+            "mood_score",
+            "mood_stability",
+            "stability_confidence",
+            "risk_level"
+          ]
+        },
+        {
+          "stage": "RAGAgent",
+          "status": "success",
+          "elapsed_s": 0.005,
+          "output_keys": []
+        },
+        {
+          "stage": "RecommendationAgent",
+          "status": "success",
+          "elapsed_s": 0.0,
+          "output_keys": []
+        },
+        {
+          "stage": "ExplanationAgent",
+          "status": "success",
+          "elapsed_s": 0.0,
+          "output_keys": []
+        },
+        {
+          "stage": "FeedbackAgent",
+          "status": "success",
+          "elapsed_s": 0.0,
+          "output_keys": []
+        },
+        {
+          "stage": "LearningAgent",
+          "status": "success",
+          "elapsed_s": 0.0,
+          "output_keys": []
+        }
+      ],
+      "pipeline_elapsed_s": 0.422
+    }
+  },
+  {
+    "id": 7,
+    "date": "2026-04-27T14:38:52.149777",
+    "input": {
+      "glasses": 3,
+      "sleep": 2,
+      "mood": "energized",
+      "activity": "high",
+      "weather": "cold"
+    },
+    "analysis": {
+      "hydration_score": 37,
+      "mood_score": 57,
+      "mood_stability": "Medium",
+      "risk_level": "High",
+      "stability_confidence": 89.2,
+      "summary": "",
+      "insights": [],
+      "recommendations": [],
+      "sustainability_tip": "",
+      "rag_sources": [],
+      "pattern_flags": [
+        {
+          "flag": "low_intake",
+          "severity": "high",
+          "message": "Only 3.0 glasses \u2014 significantly below the 8-glass recommendation."
+        },
+        {
+          "flag": "sleep_deprivation",
+          "severity": "medium",
+          "message": "2.0 hours sleep detected \u2014 below the 7-9 hour optimal range."
+        },
+        {
+          "flag": "activity_deficit",
+          "severity": "medium",
+          "message": "High activity requires 7+ glasses; current intake may not compensate sweat loss."
+        }
+      ],
+      "feedback_adjustment": 0,
+      "learning_notes": "",
+      "agent_logs": [
+        {
+          "stage": "InputAgent",
+          "status": "success",
+          "elapsed_s": 0.001,
+          "output_keys": [
+            "glasses",
+            "sleep",
+            "mood",
+            "activity",
+            "weather",
+            "input_errors",
+            "input_valid",
+            "logged_at"
+          ]
+        },
+        {
+          "stage": "PreprocessAgent",
+          "status": "success",
+          "elapsed_s": 0.0,
+          "output_keys": [
+            "glasses_norm",
+            "sleep_norm",
+            "activity_score",
+            "weather_score",
+            "mood_baseline",
+            "sleep_debt",
+            "hydration_deficit",
+            "weather_stress",
+            "wellness_index",
+            "mood_text"
+          ]
+        },
+        {
+          "stage": "PatternAgent",
+          "status": "success",
+          "elapsed_s": 0.0,
+          "output_keys": [
+            "pattern_flags",
+            "flags_count"
+          ]
+        },
+        {
+          "stage": "PredictionAgent",
+          "status": "success",
+          "elapsed_s": 0.245,
+          "output_keys": [
+            "hydration_score",
+            "mood_score",
+            "mood_stability",
+            "stability_confidence",
+            "risk_level"
+          ]
+        },
+        {
+          "stage": "RAGAgent",
+          "status": "success",
+          "elapsed_s": 0.0,
+          "output_keys": []
+        },
+        {
+          "stage": "RecommendationAgent",
+          "status": "success",
+          "elapsed_s": 0.0,
+          "output_keys": []
+        },
+        {
+          "stage": "ExplanationAgent",
+          "status": "success",
+          "elapsed_s": 0.0,
+          "output_keys": []
+        },
+        {
+          "stage": "FeedbackAgent",
+          "status": "success",
+          "elapsed_s": 0.0,
+          "output_keys": []
+        },
+        {
+          "stage": "LearningAgent",
+          "status": "success",
+          "elapsed_s": 0.0,
+          "output_keys": []
+        }
+      ],
+      "pipeline_elapsed_s": 0.331
+    }
+  }
+]
